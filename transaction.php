@@ -98,23 +98,22 @@ if ($result && mysqli_num_rows($result) > 0) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Transaction History</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=3">
     <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
 </head>
 
 <body id="page-transition"
-    class="ui-app-shell flex bg-[#34495E] font-sans text-gray-900 translate-y-5 opacity-0 transition-all duration-500">
+    class="ui-app-shell flex font-sans text-gray-900 translate-y-5 opacity-0 transition-all duration-500">
 
     <?php include __DIR__ . '/includes/sidebar.php'; ?>
-    <div class="flex-1">
-        
-    </div>
-    <div class="ui-main-panel bg-gray-100 m-6 w-full p-4 space-y-4 rounded-2xl">
+    <div class="ui-main-panel m-6 w-full p-4 space-y-4 rounded-2xl">
         <?php include __DIR__ . '/includes/topbar.php'; ?>
-        <h1 class="section-heading reveal max-lg:text-2xl xl:text-4xl font-bold text-gray-800 mb-4">Transaction History</h1>
+        <h1 class="section-heading reveal max-lg:text-2xl xl:text-4xl font-extrabold text-gray-800 mb-4">Transaction History</h1>
         <div class="flex justify-between items-center">
             <div class="">
-                <h2 class="text-2xl font-semibold mb-2">All Transactions</h2>
+                <h2 class="text-2xl font-extrabold mb-2">All Transactions</h2>
                 <p class="text-gray-600 mb-4">Review all past transactions made in the store.</p>
             </div>
             <div class="flex flex-col md:flex-row md:items-center md:justify-between gap-4 mb-6">
@@ -318,6 +317,7 @@ if ($result && mysqli_num_rows($result) > 0) {
     <script>
         const ordersData = <?= json_encode($orders) ?>;
     </script>
+    <script src="assets/js/script.js"></script>
 </body>
 
 </html>

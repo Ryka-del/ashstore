@@ -628,7 +628,7 @@ window.addEventListener("DOMContentLoaded", () => {
                 e.preventDefault();
                 page.classList.remove("translate-y-0", "opacity-100");
                 page.classList.add("translate-y-5", "opacity-0");
-                setTimeout(() => { window.location = href; }, 500);
+                setTimeout(() => { window.location = href; }, 250);
             });
         }
     });
@@ -642,11 +642,18 @@ window.addEventListener("pageshow", () => {
     }
 });
 
-window.addEventListener("load", () => {
+function hidePageLoader() {
     const loader = document.getElementById("page-loader");
-    if (!loader) return;
-    loader.style.display = "none"; // hide loader once everything is loaded
-});
+    if (!loader || loader.dataset.hidden) return;
+    loader.dataset.hidden = "1";
+    loader.style.transition = "opacity 0.25s ease";
+    loader.style.opacity = "0";
+    setTimeout(() => { loader.style.display = "none"; }, 260);
+}
+
+// Hide as soon as everything is loaded, or after 3 seconds max — whichever is first
+window.addEventListener("load", hidePageLoader);
+setTimeout(hidePageLoader, 3000);
 
 
 

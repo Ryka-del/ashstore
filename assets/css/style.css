@@ -1,15 +1,15 @@
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap');
 
 :root {
-    --ui-bg: #34495E;
-    --ui-bg-deep: #2b3d4f;
+    --ui-bg: #17211a;
+    --ui-bg-deep: #0e1a11;
     --ui-primary: #3498DB;
     --ui-primary-deep: #2980B9;
     --ui-white: #ffffff;
     --ui-surface: rgba(255, 255, 255, 0.78);
-    --ui-line: rgba(52, 73, 94, 0.12);
-    --ui-shadow: 0 30px 60px rgba(19, 34, 48, 0.18);
-    --ui-shadow-soft: 0 18px 40px rgba(28, 57, 84, 0.12);
+    --ui-line: rgba(23, 33, 26, 0.12);
+    --ui-shadow: 0 30px 60px rgba(10, 20, 12, 0.18);
+    --ui-shadow-soft: 0 18px 40px rgba(15, 30, 18, 0.12);
 }
 
 html {
@@ -24,9 +24,9 @@ body {
     position: relative;
     overflow-x: hidden;
     background:
-        radial-gradient(circle at top left, rgba(52, 152, 219, 0.28), transparent 28%),
-        radial-gradient(circle at top right, rgba(255, 255, 255, 0.14), transparent 24%),
-        linear-gradient(135deg, var(--ui-bg) 0%, var(--ui-bg-deep) 100%);
+        radial-gradient(circle at top left, rgba(93, 187, 99, 0.22), transparent 28%),
+        radial-gradient(circle at top right, rgba(234, 247, 255, 0.6), transparent 24%),
+        linear-gradient(120deg, #f7fcff 0%, #ffffff 42%, #effaf3 72%, #eaf7ff 100%);
 }
 
 .ui-app-shell::before,
@@ -45,7 +45,7 @@ body {
     height: 26rem;
     top: -8rem;
     right: -6rem;
-    background: radial-gradient(circle, rgba(52, 152, 219, 0.32) 0%, rgba(52, 152, 219, 0) 70%);
+    background: radial-gradient(circle, rgba(93, 187, 99, 0.28) 0%, rgba(93, 187, 99, 0) 70%);
     animation: floatOrb 11s ease-in-out infinite;
 }
 
@@ -73,18 +73,16 @@ body {
 }
 
 .ui-main-panel {
-    background: linear-gradient(180deg, rgba(248, 250, 252, 0.95) 0%, rgba(237, 242, 247, 0.92) 100%);
-    border: 1px solid rgba(255, 255, 255, 0.55);
+    background: linear-gradient(180deg, rgba(247, 253, 249, 0.97) 0%, rgba(236, 248, 240, 0.95) 100%);
+    border: 1px solid rgba(255, 255, 255, 0.7);
     box-shadow: var(--ui-shadow);
     backdrop-filter: blur(16px);
 }
 
 .ui-sidebar {
-    background:
-        linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0)),
-        linear-gradient(180deg, #34495E 0%, #2e4152 100%);
-    box-shadow: 18px 0 45px rgba(16, 27, 38, 0.22);
-    border-right: 1px solid rgba(255, 255, 255, 0.08);
+    background: linear-gradient(180deg, #ffffff 0%, #f0faf3 100%);
+    box-shadow: 4px 0 24px rgba(23, 33, 26, 0.07);
+    border-right: 1px solid rgba(93, 187, 99, 0.2);
 }
 
 .ui-sidebar-avatar {
@@ -100,9 +98,9 @@ body {
 
 .ui-nav-link:hover,
 .ui-nav-link.is-active {
-    background: linear-gradient(180deg, rgba(52, 152, 219, 0.95), rgba(41, 128, 185, 0.95));
-    border-color: rgba(255, 255, 255, 0.18);
-    box-shadow: 0 18px 30px rgba(19, 47, 71, 0.35);
+    background: rgba(93, 187, 99, 0.16);
+    border-color: rgba(93, 187, 99, 0.35);
+    box-shadow: 0 6px 16px rgba(23, 33, 26, 0.07);
     transform: translateY(-3px) rotateX(6deg);
 }
 

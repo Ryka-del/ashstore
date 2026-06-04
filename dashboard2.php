@@ -185,7 +185,7 @@ function range_label($r)
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Dashboard</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=3">
     <script src="https://cdn.tailwindcss.com"></script>
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
@@ -194,16 +194,16 @@ function range_label($r)
 </head>
 
 <body id="page-transition"
-    class="ui-app-shell flex bg-[#34495E] font-sans text-gray-900 translate-y-5 opacity-0 transition-all duration-500 text-sm text-gray-500">
+    class="ui-app-shell flex font-sans text-gray-900 translate-y-5 opacity-0 transition-all duration-500 text-sm text-gray-500">
     <?php include 'includes/sidebar.php'; ?>
     <!-- Container -->
-    <div class="ui-main-panel bg-gray-100 m-6 w-full min-h-screen p-6 space-y-6 rounded-3xl">
+    <div class="ui-main-panel m-6 w-full min-h-screen p-6 space-y-6 rounded-3xl">
         <?php include 'includes/topbar.php'; ?>
-        <h2 class="section-heading reveal font-bold text-2xl">Dashboard</h2>
+        <h2 class="section-heading reveal font-extrabold text-2xl">Dashboard</h2>
         <!-- Sales Overview Header -->
         <section class="flex items-center justify-between space-y-3">
             <div>
-                <h2 class="text-lg text-gray-700 font-semibold">Sales Overview</h2>
+                <h2 class="text-lg text-gray-700 font-bold">Sales Overview</h2>
                 <p class="text-gray-500 text-sm">Your current sales summary and activity</p>
             </div>
             <!-- Right: Controls (pure PHP via form) -->
@@ -297,9 +297,7 @@ function range_label($r)
                 </div>
             </div>
         </section>
-        <div class="bg-gray-100 min-h-screen">
-
-            <!-- Charts Section -->
+        <!-- Charts Section -->
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-6">
                 <div class="ui-chart-card tilt-card reveal flex flex-col items-center bg-white shadow rounded-xl p-4 h-64">
                     <p class="text-lg"><i class='bx bx-chart-spline text-purple-500'></i> Sales Chart</p>
@@ -435,7 +433,6 @@ function range_label($r)
                     </table>
                 </div>
             </div>
-        </div>
 
     </div>
     <script>

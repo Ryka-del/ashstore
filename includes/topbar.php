@@ -7,17 +7,17 @@ if (session_status() === PHP_SESSION_NONE) {
 <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
 
 <!-- Topbar -->
-<div class="ui-mobilebar w-full flex items-center justify-between py-4 lg:hidden ">
+<div class="ui-mobilebar w-full flex items-center justify-between py-3 px-1 lg:hidden">
 
     <!-- Logo/Title -->
-    <div class="flex items-center space-x-4">
-        <h1 class="text-2xl font-bold">Store Management</h1>
+    <div class="flex items-center gap-2">
+        <img src="assets/images/avocart.png" alt="Avocart" class="w-8 h-8 object-contain rounded-lg bg-white/10 p-0.5">
+        <h1 class="text-xl font-extrabold tracking-tight">Avocart</h1>
     </div>
 
     <!-- User Info -->
-    <div class="flex items-center space-x-4">
-
-
+    <div class="flex items-center space-x-3">
+        <span class="text-sm font-semibold text-gray-700"><?php echo htmlspecialchars($_SESSION['fullname']); ?></span>
         <!-- Hamburger Menu Button -->
         <button id="menuToggle" class="text-2xl hover:text-gray-300 transition">
             <i class="bx bx-menu"></i>
@@ -33,19 +33,19 @@ if (session_status() === PHP_SESSION_NONE) {
         <span class="text-lg font-semibold"><?php echo htmlspecialchars($_SESSION['fullname']); ?></span>
     </div>
     <nav class="flex flex-col space-y-1 p-4">
-        <a href="home.php" class="ui-nav-link flex items-center space-x-3 p-3 rounded-lg hover:bg-[#2980B9] transition">
+        <a href="home.php" class="ui-nav-link flex items-center space-x-3 p-3 rounded-lg hover:bg-green-50 transition">
             <i class='bx bx-home-alt text-2xl'></i>
             <span>Home</span>
         </a>
-        <a href="dashboard2.php" class="ui-nav-link flex items-center space-x-3 p-3 rounded-lg hover:bg-[#2980B9] transition">
+        <a href="dashboard2.php" class="ui-nav-link flex items-center space-x-3 p-3 rounded-lg hover:bg-green-50 transition">
             <i class='bx bx-grid-column-left text-2xl'></i>
             <span>Dashboard</span>
         </a>
-        <a href="products.php" class="ui-nav-link flex items-center space-x-3 p-3 rounded-lg hover:bg-[#2980B9] transition">
+        <a href="products.php" class="ui-nav-link flex items-center space-x-3 p-3 rounded-lg hover:bg-green-50 transition">
             <i class="bx bx-package text-2xl"></i>
             <span>Products</span>
         </a>
-        <a href="transaction.php" class="ui-nav-link flex items-center space-x-3 p-3 rounded-lg hover:bg-[#2980B9] transition">
+        <a href="transaction.php" class="ui-nav-link flex items-center space-x-3 p-3 rounded-lg hover:bg-green-50 transition">
             <i class="bx bx-list-ul-square text-2xl"></i>
             <span>Transactions</span>
         </a>

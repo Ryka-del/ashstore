@@ -158,7 +158,7 @@ if (isset($_GET['barcode'])) {
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Product</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=3">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -170,11 +170,11 @@ if (isset($_GET['barcode'])) {
 </head>
 
 <body id="page-transition"
-    class="ui-app-shell flex bg-[#34495E] font-sans text-gray-900 translate-y-5 opacity-0 transition-all duration-500">
+    class="ui-app-shell flex font-sans text-gray-900 translate-y-5 opacity-0 transition-all duration-500">
     <?php include 'includes/sidebar.php'; ?>
-    <div class="ui-main-panel bg-gray-100 m-6 w-full min-h-screen p-6 space-y-6 rounded-3xl">
+    <div class="ui-main-panel m-6 w-full min-h-screen p-6 space-y-6 rounded-3xl">
         <?php include 'includes/topbar.php'; ?>
-        <h2 class="section-heading reveal text-4xl font-bold text-gray-800 mb-4">Products</h2>
+        <h2 class="section-heading reveal text-4xl font-extrabold text-gray-800 mb-4">Products</h2>
 
         <!-- <div class="">
             <?php if ($low > 0): ?>

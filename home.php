@@ -34,7 +34,7 @@ $result = $conn->query($sql);
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Home</title>
-    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/style.css?v=3">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
     <link href='https://cdn.boxicons.com/fonts/basic/boxicons.min.css' rel='stylesheet'>
     <script src="https://cdn.tailwindcss.com"></script>
@@ -43,7 +43,7 @@ $result = $conn->query($sql);
 </head>
 
 <body id="page-transition"
-    class="ui-app-shell flex bg-[#34495E] xl:min-h-screen md:max-h-screen translate-y-5 opacity-0 transition-all duration-500">
+    class="ui-app-shell flex xl:min-h-screen md:max-h-screen translate-y-5 opacity-0 transition-all duration-500">
     <?php include 'includes/sidebar.php'; ?>
     <!-- Page Loader -->
     <div id="page-loader" class="fixed inset-0 flex items-center justify-center bg-white z-50">
@@ -51,7 +51,7 @@ $result = $conn->query($sql);
     </div>
 
     <!-- Full Page Wrapper -->
-    <div class="ui-main-panel w-full p-0 m-6 overflow-hidden bg-gray-100 rounded-3xl">
+    <div class="ui-main-panel w-full p-0 m-6 overflow-hidden rounded-3xl">
         <!-- New div at the top of the full page wrapper -->
         <?php include 'includes/topbar.php'; ?>
 
@@ -63,7 +63,7 @@ $result = $conn->query($sql);
                 <!-- Category + Search -->
                 <div
                     class="flex flex-col sm:flex-row max-md:flex-col-reverse rounded-2xl justify-between sm:px-0 py-4 sm:py-2">
-                    <h3 class="section-heading reveal xl:text-3xl sm:text-3xl max-md:text-2xl font-bold max-md:mt-4 text-start sm:mb-0">Choose
+                    <h3 class="section-heading reveal xl:text-3xl sm:text-3xl max-md:text-2xl font-extrabold max-md:mt-4 text-start sm:mb-0">Choose
                         Category</h3>
                     <form method="GET" class="relative w-full sm:w-72">
                         <i
